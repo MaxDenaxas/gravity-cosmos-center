@@ -4,12 +4,12 @@ import TargetAudienceSection from '../components/TargetAudienceSection';
 
 const Services = () => {
   const services = [
+    { title: "Λογοθεραπεία", description: "Υποστήριξη για την ανάπτυξη της επικοινωνίας και των γλωσσικών δεξιοτήτων.", icon: Users, color: "from-cyan-700 to-blue-700" },
+    { title: "Εργοθεραπεία", description: "Εξειδικευμένες θεραπευτικές παρεμβάσεις για την ανάπτυξη και βελτίωση των καθημερινών δεξιοτήτων.", icon: Brain, color: "from-orange-700 to-red-700" },
     { title: "Ατομική ψυχοθεραπεία", description: "Προσωπικές συνεδρίες σχεδιασμένες για να σας βοηθήσουν να βρείτε ψυχική ισορροπία και να αντιμετωπίσετε δυσκολίες.", icon: Brain, color: "from-blue-600 to-purple-700" },
     { title: "Συμβουλευτική", description: "Υποστήριξη και καθοδήγηση σε θέματα προσωπικής ανάπτυξης και καθημερινότητας.", icon: Puzzle, color: "from-teal-700 to-blue-700" },
     { title: "Online Συνεδρίες", description: "Άνετες και ασφαλείς συνεδρίες μέσω διαδικτύου, από όπου κι αν βρίσκεστε.", icon: Users, color: "from-green-700 to-teal-700" },
     { title: "Ομαδική Θεραπεία", description: "Θεραπευτικές ομάδες που προσφέρουν στήριξη μέσα από την κοινότητα και την αλληλεπίδραση.", icon: Heart, color: "from-pink-700 to-purple-700" },
-    { title: "Εργοθεραπεία", description: "Εξειδικευμένες θεραπευτικές παρεμβάσεις για την ανάπτυξη και βελτίωση των καθημερινών δεξιοτήτων.", icon: Brain, color: "from-orange-700 to-red-700" },
-    { title: "Λογοθεραπεία", description: "Υποστήριξη για την ανάπτυξη της επικοινωνίας και των γλωσσικών δεξιοτήτων.", icon: Users, color: "from-cyan-700 to-blue-700" },
     { title: "Ειδική Αγωγή", description: "Εξατομικευμένα προγράμματα εκπαίδευσης και υποστήριξης για παιδιά με ειδικές μαθησιακές ανάγκες.", icon: Heart, color: "from-violet-600 to-purple-700" },
   ];
 
