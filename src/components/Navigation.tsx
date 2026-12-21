@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Menu } from 'lucide-react';
 import { useState } from 'react';
-import LogoMark from './LogoMark';
+import Logo from './Logo';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const Navigation = () => {
@@ -24,7 +24,7 @@ const Navigation = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           <Link to="/" className="flex items-center gap-4">
-            <LogoMark size={64} />
+            <Logo size={64} />
             <div>
               <span className="block text-2xl font-bold text-foreground">Gravity</span>
               <p className="text-sm text-foreground">Balance the mind. Empower the path.</p>
