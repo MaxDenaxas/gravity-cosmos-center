@@ -2,13 +2,14 @@ import { useState } from 'react';
 import { Phone, Mail, MapPin, Instagram, Facebook } from 'lucide-react';
 import gravityLogo from '../assets/gravity-logo-transparent.png';
 import ContactModal from './ContactModal';
+import { contact } from '../data/contact';
 
 const Footer = () => {
   const [modalOpen, setModalOpen] = useState(false);
 
   return (
     <footer className="relative z-10 border-t border-white/10 bg-white/5 backdrop-blur-sm">
-      <div className="container mx-auto px-4 py-12">
+      <div className="container mx-auto px-4 pt-12 pb-28 md:pb-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div className="flex flex-col items-center md:items-start gap-4">
             <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" className="w-20 h-20 object-contain rounded-full" />
@@ -19,9 +20,9 @@ const Footer = () => {
 
           <div className="flex flex-col gap-3 items-center md:items-start">
             <h4 className="text-foreground font-semibold mb-2">Επικοινωνία</h4>
-            <a href="tel:+306981219691" className="flex items-center gap-2 text-cta hover:underline transition-colors">
+            <a href={contact.phone.href} className="flex min-h-11 items-center gap-2 text-cta hover:underline transition-colors">
               <Phone size={16} />
-              <span>698 121 9691</span>
+              <span>{contact.phone.display}</span>
             </a>
             <a href="mailto:gravity.center25@gmail.com" className="flex items-center gap-2 text-foreground/60 hover:text-foreground transition-colors">
               <Mail size={16} />

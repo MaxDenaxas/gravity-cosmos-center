@@ -2,6 +2,7 @@ import { Orbit, Atom } from 'lucide-react';
 import Navigation from '../components/Navigation';
 import TopBar from '../components/TopBar';
 import Footer from '../components/Footer';
+import CallBar from '../components/CallBar';
 
 const About = () => {
   return (
@@ -41,6 +42,7 @@ const About = () => {
         </div>
       </main>
       <Footer />
+      <CallBar />
     </div>
   );
 };

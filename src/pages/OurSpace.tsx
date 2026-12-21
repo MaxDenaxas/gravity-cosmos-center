@@ -3,6 +3,7 @@ import { ArrowLeft } from 'lucide-react';
 import Navigation from '../components/Navigation';
 import TopBar from '../components/TopBar';
 import Footer from '../components/Footer';
+import CallBar from '../components/CallBar';
 import { useScrollFadeIn } from '../hooks/useScrollFadeIn';
 
 import space1 from '../assets/space-1.jpg';
@@ -78,6 +79,7 @@ const OurSpace = () => {
       </main>
 
       <Footer />
+      <CallBar />
     </div>
   );
 };

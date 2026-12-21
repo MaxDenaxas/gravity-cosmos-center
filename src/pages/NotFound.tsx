@@ -1,5 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import CallBar from "../components/CallBar";
 
 const NotFound = () => {
   const location = useLocation();
@@ -20,6 +21,7 @@ const NotFound = () => {
           Return to Home
         </a>
       </div>
+      <CallBar />
     </div>
   );
 };

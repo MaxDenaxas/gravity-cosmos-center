@@ -2,6 +2,7 @@ import { Brain, Users, Heart, Puzzle } from 'lucide-react';
 import Navigation from '../components/Navigation';
 import TopBar from '../components/TopBar';
 import Footer from '../components/Footer';
+import CallBar from '../components/CallBar';
 import TargetAudienceSection from '../components/TargetAudienceSection';
 
 const Services = () => {
@@ -56,6 +57,7 @@ const Services = () => {
 
       <TargetAudienceSection />
       <Footer />
+      <CallBar />
     </div>
   );
 };

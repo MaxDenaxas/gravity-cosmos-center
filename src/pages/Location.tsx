@@ -2,6 +2,7 @@ import { MapPin } from 'lucide-react';
 import Navigation from '../components/Navigation';
 import TopBar from '../components/TopBar';
 import Footer from '../components/Footer';
+import CallBar from '../components/CallBar';
 
 const Location = () => {
   return (
@@ -50,7 +51,7 @@ const Location = () => {
                       <div className="w-5 h-5 bg-cta/30 rounded-full mt-1"></div>
                       <div>
                         <h3 className="font-semibold text-lg">Επικοινωνία</h3>
-                        <p className="text-foreground/70">Τηλ: <a href="tel:+306981219691" className="hover:text-foreground transition-colors">6981219691</a></p>
+                        <p className="text-foreground/70 flex items-center gap-1">Τηλ: <a href="tel:+306981219691" className="inline-flex min-h-11 items-center px-1 hover:text-foreground transition-colors">698 121 9691</a></p>
                         <p className="text-foreground/70">Email: <a href="mailto:gravity.center25@gmail.com" className="hover:text-foreground transition-colors">gravity.center25@gmail.com</a></p>
                       </div>
                     </div>
@@ -77,6 +78,7 @@ const Location = () => {
         </div>
       </main>
       <Footer />
+      <CallBar />
     </div>
   );
 };
