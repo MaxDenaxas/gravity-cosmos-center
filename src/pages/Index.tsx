@@ -1,6 +1,7 @@
 import Hero from '../components/Hero';
 import Navigation from '../components/Navigation';
 import TopBar from '../components/TopBar';
+import ServicesCloud from '../components/ServicesCloud';
 import OurSpaceSection from '../components/OurSpaceSection';
 import TherapistsSection from '../components/TherapistsSection';
 import Footer from '../components/Footer';
@@ -28,6 +29,7 @@ const Index = () => {
       <Navigation />
       <main>
         <Hero />
+        <ServicesCloud />
         <OurSpaceSection />
         <TherapistsSection />
       </main>
