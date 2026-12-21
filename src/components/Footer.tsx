@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from 'lucide-react';
-import gravityLogo from '../assets/gravity-logo-transparent.png';
+import LogoMark from './LogoMark';
 import ContactModal from './ContactModal';
 import { contact } from '../data/contact';
 
@@ -12,7 +12,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 pt-12 pb-28 md:pb-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div className="flex flex-col items-center md:items-start gap-4">
-            <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" width={80} height={80} className="w-20 h-20 object-contain rounded-full" />
+            <LogoMark size={80} />
             <p className="text-foreground text-sm text-center md:text-left">
               Balance the mind. Empower the path.
             </p>
