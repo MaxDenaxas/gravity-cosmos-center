@@ -146,7 +146,6 @@ npm ci
 |---|---|
 | `npm run dev` | Τοπικός server στο http://localhost:8080 |
 | `npm run build` | Παραγωγή των στατικών αρχείων στο `dist/` |
-| `npm run build:dev` | Build σε development mode |
 | `npm run preview` | Προεπισκόπηση του build |
 | `npm run lint` | Έλεγχος με ESLint |
 | `npm run typecheck` | Έλεγχος τύπων TypeScript |
@@ -247,11 +246,8 @@ npm run build       # τελικός έλεγχος ότι χτίζει
 
 - **Το αρχικό HTML είναι κενό.** Το περιεχόμενο δημιουργείται με JavaScript, άρα ο τίτλος και η περιγραφή ανά σελίδα φαίνονται μόνο σε όσους εκτελούν JS. Οι προεπισκοπήσεις κοινοποίησης (Facebook, Viber κ.ά.) δεν εκτελούν JS και θα δείχνουν τον τίτλο της αρχικής.
 - **Δεν υπάρχουν αυτοματοποιημένα τεστ.**
-- Το `package.json` έχει ακόμη το όνομα `vite_react_shadcn_ts` από το αρχικό πρότυπο.
 
 ## Συνεισφορά
-
-Το project ξεκίνησε με το [Lovable](https://lovable.dev) και συνεχίστηκε με χειροκίνητες διορθώσεις. Το πακέτο `lovable-tagger` παραμένει ως εργαλείο ανάπτυξης και είναι ενεργό μόνο σε development mode (`npm run dev`, `npm run build:dev`).
 
 ### Κανόνες εργασίας
 
