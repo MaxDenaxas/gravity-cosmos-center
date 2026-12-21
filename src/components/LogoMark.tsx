@@ -9,13 +9,13 @@ interface LogoMarkProps {
 /**
  * Το λογότυπο μέσα σε λευκό κύκλο. Το λογότυπο έχει σκούρα γράμματα και
  * διάφανο φόντο, οπότε χρειάζεται λευκό υπόβαθρο για να διαβάζεται πάνω
- * στο σκούρο φόντο του σάιτ. Το περιθώριο κρατά τις άκρες του λογοτύπου
- * μέσα στον κύκλο.
+ * στο σκούρο φόντο του σάιτ. Το αρχείο είναι κομμένο ακριβώς στον κύκλο που
+ * περικλείει το λογότυπο, οπότε το λευκό υπόβαθρο φαίνεται όσο λιγότερο γίνεται.
  */
 const LogoMark = ({ size, className = '' }: LogoMarkProps) => (
   <span
     className={`inline-flex shrink-0 items-center justify-center rounded-full bg-white ${className}`}
-    style={{ width: size, height: size, padding: Math.round(size * 0.07) }}
+    style={{ width: size, height: size, padding: Math.round(size * 0.01) }}
   >
     <img
       src={gravityLogo}

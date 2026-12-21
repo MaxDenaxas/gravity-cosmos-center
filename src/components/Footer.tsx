@@ -12,7 +12,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 pt-12 pb-28 md:pb-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div className="flex flex-col items-center md:items-start gap-4">
-            <LogoMark size={80} />
+            <LogoMark size={96} />
             <p className="text-foreground text-sm text-center md:text-left">
               Balance the mind. Empower the path.
             </p>

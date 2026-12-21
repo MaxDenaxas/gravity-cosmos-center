@@ -1,4 +1,4 @@
-import { MapPin } from 'lucide-react';
+import { MapPin, Clock, Phone } from 'lucide-react';
 import Layout from '../components/Layout';
 import { contact } from '../data/contact';
 
@@ -27,7 +27,7 @@ const Location = () => {
                   
                   <div className="space-y-4">
                     <div className="flex items-start gap-3">
-                      <MapPin className="text-cta mt-1" size={20} />
+                      <MapPin className="text-cta mt-1 shrink-0" size={20} aria-hidden="true" />
                       <div>
                         <h3 className="font-semibold text-lg">Διεύθυνση</h3>
                         <p className="text-foreground">{contact.address.full}</p>
@@ -35,7 +35,7 @@ const Location = () => {
                     </div>
                     
                     <div className="flex items-start gap-3">
-                      <div className="w-5 h-5 bg-primary/30 rounded-full mt-1"></div>
+                      <Clock className="text-cta mt-1 shrink-0" size={20} aria-hidden="true" />
                       <div>
                         <h3 className="font-semibold text-lg">Ώρες Λειτουργίας</h3>
                         {contact.hours.map((h) => (
@@ -45,7 +45,7 @@ const Location = () => {
                     </div>
                     
                     <div className="flex items-start gap-3">
-                      <div className="w-5 h-5 bg-cta/30 rounded-full mt-1"></div>
+                      <Phone className="text-cta mt-1 shrink-0" size={20} aria-hidden="true" />
                       <div>
                         <h3 className="font-semibold text-lg">Επικοινωνία</h3>
                         <p className="text-foreground flex items-center gap-1">Τηλ: <a href={contact.phone.href} className="inline-flex min-h-11 items-center px-1 hover:text-foreground transition-colors">{contact.phone.display}</a></p>
