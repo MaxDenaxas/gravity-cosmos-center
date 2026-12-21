@@ -1,16 +1,12 @@
 import { MapPin } from 'lucide-react';
-import Navigation from '../components/Navigation';
-import TopBar from '../components/TopBar';
-import Footer from '../components/Footer';
-import CallBar from '../components/CallBar';
+import Layout from '../components/Layout';
+import { contact } from '../data/contact';
 
 const Location = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#4B2E83] via-[#5C3D96] to-[#6E4FAA] relative overflow-hidden">
-      <TopBar />
-      <Navigation />
+    <Layout>
 
-      <main className="relative z-10 py-20">
+      <div className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
@@ -34,7 +30,7 @@ const Location = () => {
                       <MapPin className="text-cta mt-1" size={20} />
                       <div>
                         <h3 className="font-semibold text-lg">Διεύθυνση</h3>
-                        <p className="text-foreground">Σαπφούς 2, Περιστέρι 121 37</p>
+                        <p className="text-foreground">{contact.address.full}</p>
                       </div>
                     </div>
                     
@@ -42,8 +38,9 @@ const Location = () => {
                       <div className="w-5 h-5 bg-primary/30 rounded-full mt-1"></div>
                       <div>
                         <h3 className="font-semibold text-lg">Ώρες Λειτουργίας</h3>
-                        <p className="text-foreground">Δευτέρα - Παρασκευή: 9:00 - 20:00</p>
-                        <p className="text-foreground">Σάββατο: 9:00 - 15:00</p>
+                        {contact.hours.map((h) => (
+                          <p key={h.days} className="text-foreground">{h.days}: {h.time}</p>
+                        ))}
                       </div>
                     </div>
                     
@@ -51,8 +48,8 @@ const Location = () => {
                       <div className="w-5 h-5 bg-cta/30 rounded-full mt-1"></div>
                       <div>
                         <h3 className="font-semibold text-lg">Επικοινωνία</h3>
-                        <p className="text-foreground flex items-center gap-1">Τηλ: <a href="tel:+306981219691" className="inline-flex min-h-11 items-center px-1 hover:text-foreground transition-colors">698 121 9691</a></p>
-                        <p className="text-foreground">Email: <a href="mailto:gravity.center25@gmail.com" className="hover:text-foreground transition-colors">gravity.center25@gmail.com</a></p>
+                        <p className="text-foreground flex items-center gap-1">Τηλ: <a href={contact.phone.href} className="inline-flex min-h-11 items-center px-1 hover:text-foreground transition-colors">{contact.phone.display}</a></p>
+                        <p className="text-foreground">Email: <a href={`mailto:${contact.email}`} className="hover:text-foreground transition-colors">{contact.email}</a></p>
                       </div>
                     </div>
                   </div>
@@ -76,10 +73,8 @@ const Location = () => {
             </div>
           </div>
         </div>
-      </main>
-      <Footer />
-      <CallBar />
-    </div>
+      </div>
+    </Layout>
   );
 };
 

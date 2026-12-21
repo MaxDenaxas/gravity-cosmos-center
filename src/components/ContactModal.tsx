@@ -1,5 +1,6 @@
 import { Phone, Mail } from 'lucide-react';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from './ui/dialog';
+import { contact } from '../data/contact';
 
 interface ContactModalProps {
   open: boolean;
@@ -17,14 +18,14 @@ const ContactModal = ({ open, onOpenChange }: ContactModalProps) => {
         </DialogHeader>
         <div className="p-6 pt-4 flex flex-col sm:flex-row gap-4">
           <a
-            href="tel:+306981219691"
+            href={contact.phone.href}
             className="flex-1 flex items-center justify-center gap-3 cta-glow bg-cta text-cta-foreground font-bold text-lg px-6 py-4 rounded-xl shadow-lg shadow-cta/30 hover:scale-105 transition-all duration-300"
           >
             <Phone size={22} />
             Καλέστε μας
           </a>
           <a
-            href="mailto:gravity.center25@gmail.com"
+            href={`mailto:${contact.email}`}
             className="flex-1 flex items-center justify-center gap-3 border-2 border-white/20 text-foreground font-bold text-lg px-6 py-4 rounded-xl hover:bg-white/5 transition-all duration-300"
           >
             <Mail size={22} />

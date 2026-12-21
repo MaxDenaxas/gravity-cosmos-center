@@ -1,9 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
-import Navigation from '../components/Navigation';
-import TopBar from '../components/TopBar';
-import Footer from '../components/Footer';
-import CallBar from '../components/CallBar';
+import Layout from '../components/Layout';
 import { useScrollFadeIn } from '../hooks/useScrollFadeIn';
 
 import space1 from '../assets/space-1.jpg';
@@ -30,11 +27,9 @@ const OurSpace = () => {
   const { ref, isVisible } = useScrollFadeIn();
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#4B2E83] via-[#5C3D96] to-[#6E4FAA] relative overflow-hidden">
-      <TopBar />
-      <Navigation />
+    <Layout>
 
-      <main className="relative z-10 py-16">
+      <div className="py-16">
         <div ref={ref} className={`container mx-auto px-4 fade-section ${isVisible ? 'visible' : ''}`}>
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-4">
@@ -78,11 +73,8 @@ const OurSpace = () => {
             </Link>
           </div>
         </div>
-      </main>
-
-      <Footer />
-      <CallBar />
-    </div>
+      </div>
+    </Layout>
   );
 };
 

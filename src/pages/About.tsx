@@ -1,16 +1,11 @@
 import { Orbit, Atom } from 'lucide-react';
-import Navigation from '../components/Navigation';
-import TopBar from '../components/TopBar';
-import Footer from '../components/Footer';
-import CallBar from '../components/CallBar';
+import Layout from '../components/Layout';
 
 const About = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#4B2E83] via-[#5C3D96] to-[#6E4FAA] relative overflow-hidden">
-      <TopBar />
-      <Navigation />
+    <Layout>
 
-      <main className="relative z-10 py-20">
+      <div className="py-20">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
@@ -40,10 +35,8 @@ const About = () => {
             </div>
           </div>
         </div>
-      </main>
-      <Footer />
-      <CallBar />
-    </div>
+      </div>
+    </Layout>
   );
 };
 

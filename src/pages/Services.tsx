@@ -1,8 +1,5 @@
 import { Brain, Users, Heart, Puzzle } from 'lucide-react';
-import Navigation from '../components/Navigation';
-import TopBar from '../components/TopBar';
-import Footer from '../components/Footer';
-import CallBar from '../components/CallBar';
+import Layout from '../components/Layout';
 import TargetAudienceSection from '../components/TargetAudienceSection';
 
 const Services = () => {
@@ -17,11 +14,7 @@ const Services = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#4B2E83] via-[#5C3D96] to-[#6E4FAA] relative overflow-hidden">
-      <TopBar />
-      <Navigation />
-      
-      <main className="relative z-10">
+    <Layout>
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-20">
@@ -57,10 +50,7 @@ const Services = () => {
       </section>
 
       <TargetAudienceSection />
-      </main>
-      <Footer />
-      <CallBar />
-    </div>
+    </Layout>
   );
 };
 

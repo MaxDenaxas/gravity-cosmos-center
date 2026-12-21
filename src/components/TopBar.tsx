@@ -17,10 +17,10 @@ const TopBar = () => {
             </a>
           </div>
           <div className="flex gap-1 md:gap-4">
-            <a href="https://www.instagram.com/gravity_center25" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex min-h-11 min-w-11 items-center justify-center md:min-h-0 md:min-w-0 hover:text-cta-text transition-colors">
+            <a href={contact.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex min-h-11 min-w-11 items-center justify-center md:min-h-0 md:min-w-0 hover:text-cta-text transition-colors">
               <Instagram size={16} aria-hidden="true" />
             </a>
-            <a href="https://www.facebook.com/groups/1291275665934673/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="flex min-h-11 min-w-11 items-center justify-center md:min-h-0 md:min-w-0 hover:text-cta-text transition-colors">
+            <a href={contact.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="flex min-h-11 min-w-11 items-center justify-center md:min-h-0 md:min-w-0 hover:text-cta-text transition-colors">
               <Facebook size={16} aria-hidden="true" />
             </a>
           </div>
