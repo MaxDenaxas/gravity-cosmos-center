@@ -48,6 +48,7 @@ export default {
 					DEFAULT: 'hsl(var(--cta))',
 					foreground: 'hsl(var(--cta-foreground))'
 				},
+				'cta-text': 'hsl(var(--cta-text))',
 				popover: {
 					DEFAULT: 'hsl(var(--popover))',
 					foreground: 'hsl(var(--popover-foreground))'

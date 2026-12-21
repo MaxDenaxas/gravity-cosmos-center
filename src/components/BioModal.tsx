@@ -26,7 +26,7 @@ const BioModal = ({ open, onOpenChange }: BioModalProps) => {
           {bioPoints.map((point, i) => (
             <div key={i} className="flex gap-3 items-start">
               <CheckCircle2 className="text-cta shrink-0 mt-0.5" size={18} />
-              <p className="text-foreground/80 text-sm leading-relaxed">{point}</p>
+              <p className="text-foreground text-sm leading-relaxed">{point}</p>
             </div>
           ))}
         </div>

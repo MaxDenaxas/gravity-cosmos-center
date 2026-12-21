@@ -31,13 +31,13 @@ const TherapistsSection = () => {
               <h3 className="text-2xl font-bold text-foreground mb-1">
                 Μαρία Κιρσανίδου
               </h3>
-              <p className="text-cta font-medium text-lg mb-5">
+              <p className="text-cta-text font-medium text-lg mb-5">
                 Ψυχολόγος
               </p>
 
               {/* Short hook bio */}
               <div className="bg-white/5 border border-white/10 rounded-xl p-5 mb-5">
-                <p className="text-foreground/70 text-sm leading-relaxed">
+                <p className="text-foreground text-sm leading-relaxed">
                   Με 25+ χρόνια κλινικής εμπειρίας και περισσότερες από 10.000 συνεδρίες, παρέχω επιστημονικά τεκμηριωμένη υποστήριξη σε παιδιά, εφήβους, ενήλικες και γονείς.
                 </p>
               </div>

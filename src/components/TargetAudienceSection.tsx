@@ -62,7 +62,7 @@ const TargetAudienceSection = () => {
                   {group.items.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <CheckCircle2 className="text-cta shrink-0 mt-0.5" size={15} />
-                      <span className="text-foreground/70 text-sm leading-relaxed">{item}</span>
+                      <span className="text-foreground text-sm leading-relaxed">{item}</span>
                     </li>
                   ))}
                 </ul>

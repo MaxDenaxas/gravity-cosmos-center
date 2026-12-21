@@ -26,8 +26,8 @@ const Navigation = () => {
           <Link to="/" className="flex items-center gap-4">
             <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" className="w-16 h-16 object-contain" />
             <div>
-              <h1 className="text-2xl font-bold text-foreground">Gravity</h1>
-              <p className="text-sm text-foreground/50">Balance the mind. Empower the path.</p>
+              <span className="block text-2xl font-bold text-foreground">Gravity</span>
+              <p className="text-sm text-foreground">Balance the mind. Empower the path.</p>
             </div>
           </Link>
 
@@ -37,8 +37,8 @@ const Navigation = () => {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`hover:text-cta transition-colors text-sm ${
-                  isActive(link.path) ? 'text-cta font-semibold' : 'text-foreground/70'
+                className={`hover:text-cta-text transition-colors text-sm ${
+                  isActive(link.path) ? 'text-cta-text font-semibold' : 'text-foreground'
                 }`}
               >
                 {link.label}
@@ -49,8 +49,8 @@ const Navigation = () => {
           {/* Mobile Navigation */}
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
-              <button className="md:hidden p-2 hover:bg-white/10 rounded-lg transition-colors">
-                <Menu size={24} className="text-foreground" />
+              <button aria-label="Μενού" className="md:hidden flex min-h-11 min-w-11 items-center justify-center hover:bg-white/10 rounded-lg transition-colors">
+                <Menu size={24} className="text-foreground" aria-hidden="true" />
               </button>
             </SheetTrigger>
             <SheetContent side="right" className="w-64 bg-[#2D1A4A] border-white/10">
@@ -60,8 +60,8 @@ const Navigation = () => {
                     key={link.path}
                     to={link.path}
                     onClick={() => setIsOpen(false)}
-                    className={`text-lg hover:text-cta transition-colors ${
-                      isActive(link.path) ? 'text-cta font-semibold' : 'text-foreground/70'
+                    className={`text-lg hover:text-cta-text transition-colors ${
+                      isActive(link.path) ? 'text-cta-text font-semibold' : 'text-foreground'
                     }`}
                   >
                     {link.label}

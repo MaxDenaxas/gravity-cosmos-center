@@ -40,7 +40,7 @@ const OurSpace = () => {
             <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-4">
               Ο Χώρος μας
             </h1>
-            <p className="text-lg text-foreground/60 max-w-2xl mx-auto">
+            <p className="text-lg text-foreground max-w-2xl mx-auto">
               Γνωρίστε το Κέντρο Ειδικών Θεραπειών Gravity
             </p>
           </div>
@@ -60,7 +60,7 @@ const OurSpace = () => {
                   />
                 </div>
                 <div className="p-3 text-center">
-                  <h3 className="text-foreground/80 text-sm font-medium">{item.label}</h3>
+                  <h2 className="text-foreground text-sm font-medium">{item.label}</h2>
                 </div>
               </div>
             ))}
@@ -69,7 +69,7 @@ const OurSpace = () => {
           <div className="text-center">
             <Link
               to="/"
-              className="inline-flex items-center gap-2 text-cta hover:text-cta/80 font-medium transition-colors"
+              className="inline-flex items-center gap-2 text-cta-text hover:text-cta-text/80 font-medium transition-colors"
             >
               <ArrowLeft size={18} />
               Επιστροφή στην Αρχική

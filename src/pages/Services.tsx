@@ -7,13 +7,13 @@ import TargetAudienceSection from '../components/TargetAudienceSection';
 
 const Services = () => {
   const services = [
-    { title: "Ατομική ψυχοθεραπεία", description: "Προσωπικές συνεδρίες σχεδιασμένες για να σας βοηθήσουν να βρείτε ψυχική ισορροπία και να αντιμετωπίσετε δυσκολίες.", icon: Brain, color: "from-blue-400 to-purple-500" },
-    { title: "Συμβουλευτική", description: "Υποστήριξη και καθοδήγηση σε θέματα προσωπικής ανάπτυξης και καθημερινότητας.", icon: Puzzle, color: "from-teal-400 to-blue-500" },
-    { title: "Online Συνεδρίες", description: "Άνετες και ασφαλείς συνεδρίες μέσω διαδικτύου, από όπου κι αν βρίσκεστε.", icon: Users, color: "from-green-400 to-teal-500" },
-    { title: "Ομαδική Θεραπεία", description: "Θεραπευτικές ομάδες που προσφέρουν στήριξη μέσα από την κοινότητα και την αλληλεπίδραση.", icon: Heart, color: "from-pink-400 to-purple-500" },
-    { title: "Εργοθεραπεία", description: "Εξειδικευμένες θεραπευτικές παρεμβάσεις για την ανάπτυξη και βελτίωση των καθημερινών δεξιοτήτων.", icon: Brain, color: "from-orange-400 to-red-500" },
-    { title: "Λογοθεραπεία", description: "Υποστήριξη για την ανάπτυξη της επικοινωνίας και των γλωσσικών δεξιοτήτων.", icon: Users, color: "from-cyan-400 to-blue-500" },
-    { title: "Ειδική Αγωγή", description: "Εξατομικευμένα προγράμματα εκπαίδευσης και υποστήριξης για παιδιά με ειδικές μαθησιακές ανάγκες.", icon: Heart, color: "from-violet-400 to-purple-500" },
+    { title: "Ατομική ψυχοθεραπεία", description: "Προσωπικές συνεδρίες σχεδιασμένες για να σας βοηθήσουν να βρείτε ψυχική ισορροπία και να αντιμετωπίσετε δυσκολίες.", icon: Brain, color: "from-blue-600 to-purple-700" },
+    { title: "Συμβουλευτική", description: "Υποστήριξη και καθοδήγηση σε θέματα προσωπικής ανάπτυξης και καθημερινότητας.", icon: Puzzle, color: "from-teal-700 to-blue-700" },
+    { title: "Online Συνεδρίες", description: "Άνετες και ασφαλείς συνεδρίες μέσω διαδικτύου, από όπου κι αν βρίσκεστε.", icon: Users, color: "from-green-700 to-teal-700" },
+    { title: "Ομαδική Θεραπεία", description: "Θεραπευτικές ομάδες που προσφέρουν στήριξη μέσα από την κοινότητα και την αλληλεπίδραση.", icon: Heart, color: "from-pink-700 to-purple-700" },
+    { title: "Εργοθεραπεία", description: "Εξειδικευμένες θεραπευτικές παρεμβάσεις για την ανάπτυξη και βελτίωση των καθημερινών δεξιοτήτων.", icon: Brain, color: "from-orange-700 to-red-700" },
+    { title: "Λογοθεραπεία", description: "Υποστήριξη για την ανάπτυξη της επικοινωνίας και των γλωσσικών δεξιοτήτων.", icon: Users, color: "from-cyan-700 to-blue-700" },
+    { title: "Ειδική Αγωγή", description: "Εξατομικευμένα προγράμματα εκπαίδευσης και υποστήριξης για παιδιά με ειδικές μαθησιακές ανάγκες.", icon: Heart, color: "from-violet-600 to-purple-700" },
   ];
 
   return (
@@ -21,13 +21,14 @@ const Services = () => {
       <TopBar />
       <Navigation />
       
-      <section className="relative z-10 py-20">
+      <main className="relative z-10">
+      <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-20">
             <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
               Οι Υπηρεσίες μας
             </h1>
-            <p className="text-xl text-foreground/70">
+            <p className="text-xl text-foreground">
               Ανακαλύψτε τον δικό σας κόσμο ισορροπίας
             </p>
           </div>
@@ -41,11 +42,11 @@ const Services = () => {
                     <div className="relative z-10">
                       <div className="flex justify-center mb-6">
                         <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center shadow-lg">
-                          <IconComponent className="text-white" size={32} />
+                          <IconComponent className="text-white" size={32} aria-hidden="true" />
                         </div>
                       </div>
-                      <h3 className="text-2xl font-bold text-white mb-4 text-center">{service.title}</h3>
-                      <p className="text-white/90 text-center leading-relaxed">{service.description}</p>
+                      <h2 className="text-2xl font-bold text-white mb-4 text-center">{service.title}</h2>
+                      <p className="text-white text-center leading-relaxed">{service.description}</p>
                     </div>
                   </div>
                 </div>
@@ -56,6 +57,7 @@ const Services = () => {
       </section>
 
       <TargetAudienceSection />
+      </main>
       <Footer />
       <CallBar />
     </div>

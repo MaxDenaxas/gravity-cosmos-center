@@ -30,7 +30,7 @@ const ServicesCloud = () => {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4">
             Οι Υπηρεσίες μας
           </h2>
-          <p className="text-lg text-foreground/60">
+          <p className="text-lg text-foreground">
             Ολοκληρωμένη υποστήριξη για κάθε ανάγκη
           </p>
         </div>
@@ -44,10 +44,10 @@ const ServicesCloud = () => {
                 className="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cta/30 hover:bg-white/10 hover:scale-[1.03] transition-all duration-300"
               >
                 <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${service.color} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                  <Icon size={26} className="text-white" />
+                  <Icon size={26} className="text-white" aria-hidden="true" />
                 </div>
                 <h3 className="text-xl font-bold text-foreground mb-2">{service.title}</h3>
-                <p className="text-foreground/60 text-sm leading-relaxed">{service.subtitle}</p>
+                <p className="text-foreground text-sm leading-relaxed">{service.subtitle}</p>
               </div>
             );
           })}

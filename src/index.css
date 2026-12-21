@@ -27,6 +27,8 @@
 
     --cta: 187 80% 55%;
     --cta-foreground: 220 60% 12%;
+    /* Ανοιχτότερο cyan μόνο για ΚΕΙΜΕΝΟ πάνω στο μωβ φόντο (αντίθεση >= 4.5:1). Τα κουμπιά κρατούν το --cta. */
+    --cta-text: 187 90% 82%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
@@ -75,4 +77,20 @@
 }
 .cta-glow:hover {
   box-shadow: 0 0 24px hsl(var(--cta) / 0.45), 0 0 48px hsl(var(--cta) / 0.2);
+}
+
+/* Σεβασμός στην ρύθμιση «μείωση κίνησης» του χρήστη: καμία ατέρμονη ή μεγάλη κίνηση. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .fade-section {
+    opacity: 1;
+    transform: none;
+  }
 }

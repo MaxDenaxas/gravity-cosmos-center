@@ -20,7 +20,7 @@ const OurSpaceSection = () => {
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4">
             Ο Χώρος μας
           </h2>
-          <p className="text-lg text-foreground/60 max-w-2xl mx-auto">
+          <p className="text-lg text-foreground max-w-2xl mx-auto">
             Ένα ζεστό &amp; ασφαλές περιβάλλον. Γνωρίστε τον χώρο του Κέντρου Gravity.
           </p>
         </div>
@@ -40,7 +40,7 @@ const OurSpaceSection = () => {
                 />
               </div>
               <div className="p-3 text-center">
-                <h3 className="text-foreground/80 text-sm font-medium">{img.label}</h3>
+                <h3 className="text-foreground text-sm font-medium">{img.label}</h3>
               </div>
             </div>
           ))}

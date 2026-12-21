@@ -16,7 +16,7 @@ const Contact = () => {
             <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
               Επικοινωνία
             </h1>
-            <p className="text-xl text-foreground/70 mb-8">
+            <p className="text-xl text-foreground mb-8">
               Το πρώτο βήμα για να βρείτε την ισορροπία σας
             </p>
           </div>
@@ -32,7 +32,7 @@ const Contact = () => {
                   <Phone className="text-cta" size={24} />
                   <div>
                     <h3 className="text-foreground font-semibold">Τηλέφωνο</h3>
-                    <p className="text-foreground/70">6981219691</p>
+                    <p className="text-foreground">6981219691</p>
                   </div>
                 </a>
                 
@@ -40,15 +40,15 @@ const Contact = () => {
                   <Mail className="text-cta" size={24} />
                   <div>
                     <h3 className="text-foreground font-semibold">Email</h3>
-                    <p className="text-foreground/70">gravity.center25@gmail.com</p>
+                    <p className="text-foreground">gravity.center25@gmail.com</p>
                   </div>
                 </a>
                 
                 <a href="https://maps.app.goo.gl/oteBKezSZz5gEuJk8" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 p-4 bg-white/5 rounded-lg hover:bg-white/10 transition-colors">
-                  <MapPin className="text-green-400" size={24} />
+                  <MapPin className="text-green-300" size={24} />
                   <div>
                     <h3 className="text-foreground font-semibold">Διεύθυνση</h3>
-                    <p className="text-foreground/70">ΚΕΝΤΡΟ ΕΙΔΙΚΩΝ ΘΕΡΑΠΕΙΩΝ GRAVITY</p>
+                    <p className="text-foreground">ΚΕΝΤΡΟ ΕΙΔΙΚΩΝ ΘΕΡΑΠΕΙΩΝ GRAVITY</p>
                   </div>
                 </a>
                 
@@ -56,23 +56,23 @@ const Contact = () => {
                   <Clock className="text-primary" size={24} />
                   <div>
                     <h3 className="text-foreground font-semibold">Ώρες Λειτουργίας</h3>
-                    <p className="text-foreground/70">Δευτέρα - Παρασκευή: 9:00 - 20:00</p>
-                    <p className="text-foreground/70">Σάββατο: 9:00 - 15:00</p>
+                    <p className="text-foreground">Δευτέρα - Παρασκευή: 9:00 - 20:00</p>
+                    <p className="text-foreground">Σάββατο: 9:00 - 15:00</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-4 p-4 bg-white/5 rounded-lg">
                   <div className="flex gap-4">
-                    <a href="https://www.instagram.com/gravity_center25" target="_blank" rel="noopener noreferrer" className="text-pink-400 hover:text-pink-300 transition-colors">
-                      <Instagram size={24} />
+                    <a href="https://www.instagram.com/gravity_center25" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="flex min-h-11 min-w-11 items-center justify-center text-pink-300 hover:text-pink-200 transition-colors">
+                      <Instagram size={24} aria-hidden="true" />
                     </a>
-                    <a href="https://www.facebook.com/groups/1291275665934673/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition-colors">
-                      <Facebook size={24} />
+                    <a href="https://www.facebook.com/groups/1291275665934673/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="flex min-h-11 min-w-11 items-center justify-center text-blue-300 hover:text-blue-200 transition-colors">
+                      <Facebook size={24} aria-hidden="true" />
                     </a>
                   </div>
                   <div>
                     <h3 className="text-foreground font-semibold">Κοινωνικά Δίκτυα</h3>
-                    <p className="text-foreground/70">Ακολουθήστε μας στα social media</p>
+                    <p className="text-foreground">Ακολουθήστε μας στα social media</p>
                   </div>
                 </div>
               </div>

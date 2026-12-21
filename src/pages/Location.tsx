@@ -25,7 +25,7 @@ const Location = () => {
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/15">
               <div className="grid md:grid-cols-2 gap-8 items-center">
                 <div className="text-foreground space-y-6">
-                  <h2 className="text-3xl font-bold text-cta">
+                  <h2 className="text-3xl font-bold text-cta-text">
                     Βρείτε μας εύκολα
                   </h2>
                   
@@ -34,7 +34,7 @@ const Location = () => {
                       <MapPin className="text-cta mt-1" size={20} />
                       <div>
                         <h3 className="font-semibold text-lg">Διεύθυνση</h3>
-                        <p className="text-foreground/70">Σαπφούς 2, Περιστέρι 121 37</p>
+                        <p className="text-foreground">Σαπφούς 2, Περιστέρι 121 37</p>
                       </div>
                     </div>
                     
@@ -42,8 +42,8 @@ const Location = () => {
                       <div className="w-5 h-5 bg-primary/30 rounded-full mt-1"></div>
                       <div>
                         <h3 className="font-semibold text-lg">Ώρες Λειτουργίας</h3>
-                        <p className="text-foreground/70">Δευτέρα - Παρασκευή: 9:00 - 20:00</p>
-                        <p className="text-foreground/70">Σάββατο: 9:00 - 15:00</p>
+                        <p className="text-foreground">Δευτέρα - Παρασκευή: 9:00 - 20:00</p>
+                        <p className="text-foreground">Σάββατο: 9:00 - 15:00</p>
                       </div>
                     </div>
                     
@@ -51,8 +51,8 @@ const Location = () => {
                       <div className="w-5 h-5 bg-cta/30 rounded-full mt-1"></div>
                       <div>
                         <h3 className="font-semibold text-lg">Επικοινωνία</h3>
-                        <p className="text-foreground/70 flex items-center gap-1">Τηλ: <a href="tel:+306981219691" className="inline-flex min-h-11 items-center px-1 hover:text-foreground transition-colors">698 121 9691</a></p>
-                        <p className="text-foreground/70">Email: <a href="mailto:gravity.center25@gmail.com" className="hover:text-foreground transition-colors">gravity.center25@gmail.com</a></p>
+                        <p className="text-foreground flex items-center gap-1">Τηλ: <a href="tel:+306981219691" className="inline-flex min-h-11 items-center px-1 hover:text-foreground transition-colors">698 121 9691</a></p>
+                        <p className="text-foreground">Email: <a href="mailto:gravity.center25@gmail.com" className="hover:text-foreground transition-colors">gravity.center25@gmail.com</a></p>
                       </div>
                     </div>
                   </div>
