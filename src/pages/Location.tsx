@@ -14,7 +14,7 @@ const Location = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
-              Που Βρισκόμαστε
+              Πού Βρισκόμαστε
             </h1>
             <div className="flex justify-center items-center gap-2 mb-8">
               <MapPin className="text-cta" size={32} />

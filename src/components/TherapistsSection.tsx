@@ -23,6 +23,8 @@ const TherapistsSection = () => {
                   <img
                     src={mariaPhoto}
                     alt="Μαρία Κιρσανίδου, Ψυχολόγος στο Περιστέρι"
+                    width={100}
+                    height={141}
                     className="w-full h-full object-cover"
                   />
                 </div>

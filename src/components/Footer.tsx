@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Phone, Mail, MapPin, Instagram, Facebook } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from 'lucide-react';
 import gravityLogo from '../assets/gravity-logo-transparent.png';
 import ContactModal from './ContactModal';
 import { contact } from '../data/contact';
@@ -12,7 +12,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 pt-12 pb-28 md:pb-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div className="flex flex-col items-center md:items-start gap-4">
-            <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" className="w-20 h-20 object-contain rounded-full" />
+            <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" width={80} height={80} className="w-20 h-20 object-contain rounded-full" />
             <p className="text-foreground text-sm text-center md:text-left">
               Balance the mind. Empower the path.
             </p>
@@ -24,14 +24,22 @@ const Footer = () => {
               <Phone size={16} />
               <span>{contact.phone.display}</span>
             </a>
-            <a href="mailto:gravity.center25@gmail.com" className="flex items-center gap-2 text-foreground hover:text-foreground transition-colors">
-              <Mail size={16} />
-              <span>gravity.center25@gmail.com</span>
+            <a href={`mailto:${contact.email}`} className="flex min-h-11 items-center gap-2 text-foreground hover:text-foreground transition-colors">
+              <Mail size={16} aria-hidden="true" />
+              <span>{contact.email}</span>
             </a>
-            <a href="https://maps.app.goo.gl/oteBKezSZz5gEuJk8" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-foreground hover:text-foreground transition-colors">
-              <MapPin size={16} />
-              <span>Περιστέρι, Αττική</span>
+            <a href={contact.mapsLink} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center gap-2 text-foreground hover:text-foreground transition-colors">
+              <MapPin size={16} aria-hidden="true" />
+              <span>{contact.address.full}</span>
             </a>
+            <div className="flex items-start gap-2 text-foreground">
+              <Clock size={16} className="mt-1 shrink-0" aria-hidden="true" />
+              <div>
+                {contact.hours.map((h) => (
+                  <p key={h.days}>{h.days}: {h.time}</p>
+                ))}
+              </div>
+            </div>
           </div>
 
           <div className="flex flex-col gap-4 items-center md:items-start">

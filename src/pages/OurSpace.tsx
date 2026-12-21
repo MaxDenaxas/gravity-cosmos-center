@@ -16,14 +16,14 @@ import space7 from '../assets/space-7.jpg';
 import space8 from '../assets/space-8.jpg';
 
 const galleryItems = [
-  { src: space7, label: 'Αίθουσα Εργοθεραπείας', alt: 'Αίθουσα εργοθεραπείας στο Κέντρο Gravity' },
-  { src: space6, label: 'Χώρος Παιχνιδιού', alt: 'Χώρος παιχνιδιού στο Κέντρο Gravity' },
-  { src: space1, label: 'Συμβολικό Παιχνίδι', alt: 'Γωνιά συμβολικού παιχνιδιού στο Κέντρο Gravity' },
-  { src: space8, label: 'Αίθουσα Αναμονής', alt: 'Αίθουσα αναμονής γονέων στο Κέντρο Gravity' },
-  { src: space5, label: 'Γραφείο Ψυχολόγου', alt: 'Γραφείο ψυχολόγου στο Κέντρο Gravity' },
-  { src: space3, label: 'Αίθουσα Λογοθεραπείας', alt: 'Αίθουσα λογοθεραπείας στο Κέντρο Gravity Περιστέρι' },
-  { src: space4, label: 'Εκπαιδευτικό Υλικό', alt: 'Εκπαιδευτικό υλικό ειδικής αγωγής στο Κέντρο Gravity' },
-  { src: space2, label: 'Βιβλιοθήκη & Υλικά', alt: 'Βιβλιοθήκη και εκπαιδευτικά υλικά στο Κέντρο Gravity' },
+  { src: space7, w: 800, h: 600, label: 'Αίθουσα Εργοθεραπείας', alt: 'Αίθουσα εργοθεραπείας στο Κέντρο Gravity' },
+  { src: space6, w: 800, h: 600, label: 'Χώρος Παιχνιδιού', alt: 'Χώρος παιχνιδιού στο Κέντρο Gravity' },
+  { src: space1, w: 800, h: 600, label: 'Συμβολικό Παιχνίδι', alt: 'Γωνιά συμβολικού παιχνιδιού στο Κέντρο Gravity' },
+  { src: space8, w: 800, h: 600, label: 'Αίθουσα Αναμονής', alt: 'Αίθουσα αναμονής γονέων στο Κέντρο Gravity' },
+  { src: space5, w: 800, h: 1067, label: 'Γραφείο Ψυχολόγου', alt: 'Γραφείο ψυχολόγου στο Κέντρο Gravity' },
+  { src: space3, w: 800, h: 1067, label: 'Αίθουσα Λογοθεραπείας', alt: 'Αίθουσα λογοθεραπείας στο Κέντρο Gravity Περιστέρι' },
+  { src: space4, w: 800, h: 600, label: 'Εκπαιδευτικό Υλικό', alt: 'Εκπαιδευτικό υλικό ειδικής αγωγής στο Κέντρο Gravity' },
+  { src: space2, w: 800, h: 1067, label: 'Βιβλιοθήκη & Υλικά', alt: 'Βιβλιοθήκη και εκπαιδευτικά υλικά στο Κέντρο Gravity' },
 ];
 
 const OurSpace = () => {
@@ -55,6 +55,8 @@ const OurSpace = () => {
                   <img
                     src={item.src}
                     alt={item.alt}
+                    width={item.w}
+                    height={item.h}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

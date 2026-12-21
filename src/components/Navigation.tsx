@@ -24,7 +24,7 @@ const Navigation = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           <Link to="/" className="flex items-center gap-4">
-            <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" className="w-16 h-16 object-contain" />
+            <img src={gravityLogo} alt="Κέντρο Ειδικών Θεραπειών Gravity Περιστέρι" width={64} height={64} className="w-16 h-16 object-contain" />
             <div>
               <span className="block text-2xl font-bold text-foreground">Gravity</span>
               <p className="text-sm text-foreground">Balance the mind. Empower the path.</p>

@@ -5,9 +5,9 @@ import photo2 from '../assets/aithousa-logotherapeias.jpg';
 import photo3 from '../assets/aithousa-ergotherapeias.jpg';
 
 const images = [
-  { src: photo1, alt: 'Γραφείο Ψυχολόγου στο Κέντρο Gravity', label: 'Γραφείο Ψυχολόγου' },
-  { src: photo2, alt: 'Αίθουσα Λογοθεραπείας στο Κέντρο Gravity', label: 'Αίθουσα Λογοθεραπείας' },
-  { src: photo3, alt: 'Αίθουσα Εργοθεραπείας στο Κέντρο Gravity', label: 'Αίθουσα Εργοθεραπείας' },
+  { src: photo1, w: 800, h: 1067, alt: 'Γραφείο Ψυχολόγου στο Κέντρο Gravity', label: 'Γραφείο Ψυχολόγου' },
+  { src: photo2, w: 800, h: 1067, alt: 'Αίθουσα Λογοθεραπείας στο Κέντρο Gravity', label: 'Αίθουσα Λογοθεραπείας' },
+  { src: photo3, w: 800, h: 600, alt: 'Αίθουσα Εργοθεραπείας στο Κέντρο Gravity', label: 'Αίθουσα Εργοθεραπείας' },
 ];
 
 const OurSpaceSection = () => {
@@ -35,6 +35,8 @@ const OurSpaceSection = () => {
                 <img
                   src={img.src}
                   alt={img.alt}
+                  width={img.w}
+                  height={img.h}
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />

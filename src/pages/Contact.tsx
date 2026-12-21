@@ -48,12 +48,12 @@ const Contact = () => {
                   <MapPin className="text-green-300" size={24} />
                   <div>
                     <h3 className="text-foreground font-semibold">Διεύθυνση</h3>
-                    <p className="text-foreground">ΚΕΝΤΡΟ ΕΙΔΙΚΩΝ ΘΕΡΑΠΕΙΩΝ GRAVITY</p>
+                    <p className="text-foreground">Σαπφούς 2, Περιστέρι 121 37</p>
                   </div>
                 </a>
                 
                 <div className="flex items-center gap-4 p-4 bg-white/5 rounded-lg">
-                  <Clock className="text-primary" size={24} />
+                  <Clock className="text-cta" size={24} aria-hidden="true" />
                   <div>
                     <h3 className="text-foreground font-semibold">Ώρες Λειτουργίας</h3>
                     <p className="text-foreground">Δευτέρα - Παρασκευή: 9:00 - 20:00</p>
